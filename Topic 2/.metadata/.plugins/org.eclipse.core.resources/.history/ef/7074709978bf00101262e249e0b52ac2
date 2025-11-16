@@ -1,0 +1,64 @@
+package app;
+
+import java.util.Random;
+
+public class Game {
+
+	public static void main(String[] args) {
+		Random rand = new Random();
+		int supermanHealth = rand.ints(1, (1000+1)).findFirst().getAsInt();
+		int batmanHealth = rand.ints(1, (1000+1)).findFirst().getAsInt();
+		
+		System.out.println("Creating our Super Heroes............");
+		Superman superman = new Superman(supermanHealth);
+		Batman batman = new Batman(batmanHealth);
+		System.out.println("Super Heroes created..");
+		
+		System.out.println("Running our game..........");
+		System.out.println("");
+		
+		System.out.println("Starting Stats..........");
+		System.out.println("");
+		System.out.println("Batman: " + batman.getHealth() + " HP");
+		System.out.println("Superman: " + superman.getHealth() + " HP");
+		
+		while(!superman.isDead() && !batman.isDead()) {
+			
+			// Check Batman's Super		
+			if (batman.canTriggerSuper()) {
+			    batman.ThrowBatarangs(superman);
+			    batman.resetSuperGuage();
+			}
+
+			// Check Superman's Super
+			if (superman.canTriggerSuper()) {
+				superman.GravitySlam(batman);
+				superman.resetSuperGuage();
+			}			
+			
+			batman.attack(superman);
+			superman.attack(batman);
+			
+			printDamageReport(batman, superman);
+			
+			System.out.println("");   // Just a formatting space for clean display
+			System.out.println("");   // Just a formatting space for clean display
+			
+			if(superman.isDead()) {
+				System.out.println("Batman defeated Superman!!");
+			}
+			
+			if(batman.isDead()) {
+				System.out.println("Superman defeated Batman!!");
+			}
+		}
+	}
+	
+	public static void printDamageReport(SuperHero batman, SuperHero superman) {
+		System.out.printf("%-10s  %-10s  %-10s  %-10s%n", "Hero", "Health", "Damage", "Total Damage");
+		System.out.println("------------------------------------------------------");
+		System.out.printf("%-10s  %-10d  %-10d  %-10d%n", batman.getName(), batman.getHealth(), batman.getDamageDealt(), batman.getDamageTotal());
+		System.out.printf("%-10s  %-10d  %-10d  %-10d%n", superman.getName(), superman.getHealth(), superman.getDamageDealt(), superman.getDamageTotal());
+	}
+}
+

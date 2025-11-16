@@ -1,0 +1,49 @@
+package storefront.cart;
+
+import storefront.products.*;
+import storefront.cart.CartItem;
+import java.util.ArrayList;
+import java.util.List;
+
+public class ShoppingCart {
+	private List<CartItem> cartItems;
+
+    public ShoppingCart() {
+        cartItems = new ArrayList<>();
+    }
+
+    // Add a product to the cart
+    public void addToCart(CombatGear product) {
+        cartItems.add(product);
+    }
+
+    // Remove a product from the cart
+    public void removeFromCart(CombatGear product) {
+        cartItems.remove(product);
+    }
+
+    // View all items in the cart
+    public List<CartItem> viewCart() {
+        return new ArrayList<>(cartItems); // return a copy for safety
+    }
+
+    // Calculate total cost of items in the cart
+    public int calculateTotal() {
+        int total = 0;
+        for (CartItem item : cartItems) {
+            total += item.getProduct().getPrice() * item.getQuantity();
+        }
+        
+        return total;
+    }
+    
+    // Update quantity of a product in inventory
+    public void updateCartQuantity(CartItem product, int newQty) {
+        product.setCartQuantity(newQty);
+    }
+
+    // Optional: clear the cart
+    public void clearCart() {
+        cartItems.clear();
+    }
+}

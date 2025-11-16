@@ -1,0 +1,75 @@
+package app;
+
+import java.util.*;
+
+public class SuperHero {
+	private String name;
+	private int health;
+	private boolean isDead;
+	private int stallTurns = 0; 
+	private int damageDealt;
+	private static final int SUPER_THRESHOLD = 100;
+	
+	public SuperHero(String name, int health) {
+		this.name = name;
+		this.health = health;
+		this.damageDealt = 0;
+	}
+	
+	public void attack(SuperHero opponent) {
+		if (this.stallTurns > 0) {
+            System.out.println(this.name + " cannot attack this turn!");
+            this.stallTurns--;
+            return;
+        }
+
+		Random rand = new Random();
+		int damage = rand.ints(1, (10+1)).findFirst().getAsInt();
+		
+		opponent.DetermineHealth(damage);
+		this.damageDealt += damage;
+		//System.out.println(String.format("%s has damage of %d and health of %d (Total Damage Dealt: %d)", opponent.name, damage, opponent.health, this.damageDealt));
+		
+
+System.out.println("--- Turn Report ---");
+System.out.printf("%-10s | %-6s | %-16s | %-13s%n", "Hero", "Health", "Damage This Turn", "Total Damage");
+System.out.println("------------------------------------------------------");
+System.out.printf("%-10s | %-6d | %-16d | %-13d%n", opponent.name, opponent.health, damage, this.damageDealt);
+System.out.printf("");
+System.out.printf("");
+
+
+	}
+	
+	public boolean isDead() {
+		return this.isDead;
+	}
+	
+	private void DetermineHealth (int damage) {
+		if(this.health - damage <= 0) {
+			this.health = 0;
+			this.isDead = true;
+		} 
+		
+		else {
+			this.health = this.health - damage;
+		}
+	}
+	
+
+	public void applyDamage(int damage) {
+		DetermineHealth(damage);
+	}
+	
+	public boolean canTriggerSuper() {
+		return damageDealt > SUPER_THRESHOLD;
+	}
+	
+	public void resetSuperGuage() {
+		this.damageDealt = 0;
+	}	
+
+	public void stallForTurns(int turns) {
+        this.stallTurns = turns;
+    }
+}

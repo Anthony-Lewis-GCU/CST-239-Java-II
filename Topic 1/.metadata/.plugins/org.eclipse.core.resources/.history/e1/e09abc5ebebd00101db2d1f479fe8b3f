@@ -1,0 +1,5 @@
+package storefront.products;
+
+public class SalableProduct {
+
+}

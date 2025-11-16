@@ -1,0 +1,25 @@
+package shape;
+
+import base.ShapeBase;
+
+public class Oval extends ShapeBase {
+
+    /**
+     * Constructor for Oval.
+     * @param width Semi-major axis
+     * @param height Semi-minor axis
+     */
+    public Oval(String name, int width, int height) {
+        super(name, width, height);
+    }
+
+    /**
+     * Calculates the area of the oval using π * a * b
+     * @return The area as an integer
+     */
+    @Override
+    public int calculateArea() {
+        double area = Math.PI * width * height; // width = a, height = b
+        return (int) Math.round(area);
+    }
+}

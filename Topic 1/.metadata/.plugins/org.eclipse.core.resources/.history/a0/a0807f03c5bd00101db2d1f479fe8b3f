@@ -1,0 +1,5 @@
+package storefront.cart;
+
+public class ShoppingCart {
+
+}

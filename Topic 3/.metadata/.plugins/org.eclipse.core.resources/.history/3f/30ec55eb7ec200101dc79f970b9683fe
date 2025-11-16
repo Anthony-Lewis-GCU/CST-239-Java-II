@@ -1,0 +1,30 @@
+package shape;
+
+import base.ShapeBase;
+
+public class Trapezoid extends ShapeBase {
+
+    /**
+     * Constructor for Trapezoid.
+     * @param topWidth Top base of the trapezoid
+     * @param bottomWidth Bottom base of the trapezoid
+     * @param height Height of the trapezoid
+     */
+    public Trapezoid(String name, int topWidth, int bottomWidth, int height) {
+        super(name, topWidth, height);
+        this.bottomWidth = bottomWidth; // add extra field to store bottom base
+    }
+
+    // Extra protected member to store bottom base
+    protected int bottomWidth;
+
+    /**
+     * Calculates the area of a trapezoid: ((b1 + b2) / 2) * h
+     * @return The area as an integer
+     */
+    @Override
+    public int calculateArea() {
+        double area = ((width + bottomWidth) / 2.0) * height;
+        return (int) Math.round(area);
+    }
+}
