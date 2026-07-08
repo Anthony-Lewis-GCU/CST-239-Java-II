@@ -1,44 +1,50 @@
 package app;
 
 /**
- * The Game class demonstrates how to use different Weapon subclasses.
- * It creates instances of Bomb and Gun, activates them, and calls their
- * fireWeapon methods to show overriding and overloading in action.
+ * The Game class demonstrates the use of polymorphism with weapons.
+ * It creates an array of WeaponInterface objects (Bomb and Gun)
+ * and fires them using a helper method. This class contains the main
+ * entry point for execution.
  */
 public class Game {
 
-	/**
-	 * Default constructor for Weapon.
-	 * No special initialization is required.
-	 */
-	public Game() {
-	    // No initialization needed
-	}
-	
-	/**
-	 * Entry point of the program. Creates weapon objects and shows how
-	 * activation, overriding, and overloading work in the Bomb and Gun classes.
-	 *
-	 * @param args Command-line arguments (not used)
-	 */
-	public static void main(String[] args) {
-        // Create instances of specific weapon types
-        Bomb bomb = new Bomb();
-        Gun  gun  = new Gun();
+    /**
+     * Default constructor for Game.
+     * No special initialization is required.
+     */
+    public Game() {
+        // No initialization needed
+    }
+
+    /**
+     * Main method serves as the entry point for the program.
+     * It creates an array of weapons and fires each one.
+     *
+     * @param args Command-line arguments (not used)
+     */
+    public static void main(String[] args) {
+        WeaponInterface[] weapons = new WeaponInterface[2];
+        weapons[0] = new Bomb();
+        weapons[1] = new Gun();
         
-        // Activate the weapons using the concrete implementation of activate()
-        // This shows how the abstract method in Weapon is implemented in subclasses
-        gun.activate(true);   // Activates the gun
-        bomb.activate(true);  // Activates the bomb
+        // Fire all weapons
+        for (int x = 0; x < weapons.length; ++x) {
+            fireWeapon(weapons[x]);
+        }
+    }
+
+    /**
+     * Fires a weapon using the WeaponInterface methods.
+     * If the weapon is a Bomb, a special message is printed.
+     *
+     * @param weapon The weapon to be fired, must implement WeaponInterface
+     */
+    private static void fireWeapon(WeaponInterface weapon) {
+        if (weapon instanceof Bomb) {
+            System.out.println("--------> I am a Bomb.");
+        }
         
-        // Call the fireWeapon(int) method using the base class parameter
-        // Demonstrates method overriding: subclass versions are executed
-        bomb.fireWeapon(10);  // Fires bomb with power 10
-        gun.fireWeapon(5);    // Fires gun with power 5
-        
-        // Call the overloaded fireWeapon() methods with no parameters
-        // Demonstrates method overloading in each subclass
-        bomb.fireWeapon();    // Uses the overloaded Bomb.fireWeapon()
-        gun.fireWeapon();     // Uses the overloaded Gun.fireWeapon(), also calls super.fireWeapon(10)
+        weapon.activate(true);
+        weapon.fireWeapon(5);
     }
 }

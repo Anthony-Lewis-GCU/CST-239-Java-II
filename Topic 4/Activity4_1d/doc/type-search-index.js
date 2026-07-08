@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"storefront.cart","l":"ShoppingCart.AddResult","k":"9"},{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"storefront.cart","l":"ShoppingCart.RemoveResult","k":"9"},{"p":"storefront.cart","l":"ShoppingCart"}];updateSearchResults();

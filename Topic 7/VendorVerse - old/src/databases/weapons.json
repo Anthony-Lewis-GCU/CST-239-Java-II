@@ -1,0 +1,25 @@
+[ {
+  "type" : "sword",
+  "name" : "Excalibur",
+  "description" : "Legendary Sword",
+  "price" : 100,
+  "storeQuantity" : 1,
+  "attackPower" : 50,
+  "durability" : 100
+}, {
+  "type" : "sword",
+  "name" : "Glamdring",
+  "description" : "Sword of Kings",
+  "price" : 1000,
+  "storeQuantity" : 3,
+  "attackPower" : 100,
+  "durability" : 100
+}, {
+  "type" : "bow",
+  "name" : "Longbow",
+  "description" : "Range Weapon",
+  "price" : 75,
+  "storeQuantity" : 2,
+  "attackPower" : 30,
+  "durability" : 100
+} ]

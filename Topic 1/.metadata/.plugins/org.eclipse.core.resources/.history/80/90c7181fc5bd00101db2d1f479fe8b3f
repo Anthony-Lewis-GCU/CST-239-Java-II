@@ -1,9 +1,0 @@
-package storefront.cart;
-
-import storefront.products.CombatGear;
-import java.util.ArrayList;
-import java.util.List;
-
-public class ShoppingCart {
-
-}

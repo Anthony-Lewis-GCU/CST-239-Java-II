@@ -1,9 +1,0 @@
-package app;
-
-public interface PersonInterface {
-	private boolean running; 
-	
-	public void walk();
-	public void run();
-	public boolean isRunning();
-}

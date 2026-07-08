@@ -1,24 +1,24 @@
 package app;
 
 /**
- * The Bomb class represents a specific type of Weapon.
- * It extends the abstract Weapon class and provides concrete implementations
- * for firing the bomb and activating it.
+ * The Bomb class represents an explosive weapon that implements
+ * the WeaponInterface. It provides methods to activate the bomb
+ * and to detonate it, either with or without specifying a power level.
  */
-public class Bomb extends Weapon {
+public class Bomb implements WeaponInterface {
 
     /**
-	 * Default constructor for Bomb.
-	 */
-	public Bomb() {
-		// No initialization required
-	}
-	
-	/**
-     * Overrides the fireWeapon(int) method from Weapon.
-     * Prints a message indicating the bomb is fired with the specified power.
+     * Default constructor for Bomb.
+     * No special initialization is required.
+     */
+    public Bomb() {
+        // No initialization required
+    }
+    
+    /**
+     * Fires the bomb with a specified power level.
      *
-     * @param power The power level of the bomb's attack
+     * @param power The power/intensity at which the bomb is detonated
      */
     @Override
     public void fireWeapon(int power) {
@@ -26,18 +26,15 @@ public class Bomb extends Weapon {
     }
     
     /**
-     * Overloaded version of fireWeapon() with no parameters.
-     * Demonstrates method overloading and calls the superclass method
-     * with a default power of 10.
+     * Fires the bomb using a default power or mode.
      */
+    @Override
     public void fireWeapon() {
-        System.out.println("In overloaded Bomb.fireWeapon()");
-        super.fireWeapon(10); // Calls Weapon.fireWeapon(int) with default power
+        System.out.println("In Bomb.fireWeapon()");
     }
 
     /**
-     * Implements the abstract activate() method from Weapon.
-     * Prints a message indicating whether the bomb is being activated or deactivated.
+     * Activates or deactivates the bomb.
      *
      * @param enable True to activate the bomb, false to deactivate
      */

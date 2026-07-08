@@ -1,3 +1,0 @@
-INDEX VERSION 1.134+C:\Users\Anthony S. Lewis\eclipse-workspace\workspaceCST-239\.metadata\.plugins\org.eclipse.jdt.core
-1865797976.index
-2528752528.index

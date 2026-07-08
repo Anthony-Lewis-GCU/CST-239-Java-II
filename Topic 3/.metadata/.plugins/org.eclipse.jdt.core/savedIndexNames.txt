@@ -1,6 +1,0 @@
-INDEX VERSION 1.134+C:\Users\Admin\OneDrive - Grand Canyon University\Documents\CST-239\workspaceCST-239\Topic 3\.metadata\.plugins\org.eclipse.jdt.core
-4256139525.index
-2565356412.index
-1688656063.index
-1865797976.index
-329377833.index

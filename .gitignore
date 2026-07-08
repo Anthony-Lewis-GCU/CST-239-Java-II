@@ -1,0 +1,7 @@
+# Eclipse workspace metadata (IDE state + embedded browser cache) — never belongs in git
+**/.metadata/
+
+# Build output / dependencies
+**/bin/
+**/node_modules/
+*.class

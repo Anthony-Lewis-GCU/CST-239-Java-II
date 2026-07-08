@@ -1,0 +1,9 @@
+[ {
+  "type" : "health",
+  "name" : "Potion",
+  "description" : "Restores health",
+  "price" : 10,
+  "storeQuantity" : 10,
+  "healthPoints" : 20,
+  "recoverySpeed" : 25
+} ]

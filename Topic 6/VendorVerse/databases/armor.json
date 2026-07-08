@@ -1,0 +1,17 @@
+[ {
+  "type" : "shield",
+  "name" : "Iron Shield",
+  "description" : "Strong defense",
+  "price" : 50,
+  "storeQuantity" : 2,
+  "defensePower" : 25,
+  "durability" : 100
+}, {
+  "type" : "helmet",
+  "name" : "Steel Helmet",
+  "description" : "Protects the head",
+  "price" : 30,
+  "storeQuantity" : 5,
+  "defensePower" : 15,
+  "durability" : 100
+} ]

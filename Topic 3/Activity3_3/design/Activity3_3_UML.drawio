@@ -1,0 +1,58 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="SRTzxuLydxQErngrvtD7">
+    <mxGraphModel dx="1426" dy="961" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-1" value="&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt; WeaponInterface" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="332" y="193" width="214" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-16" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.539;exitY=0.004;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.014;entryY=0.404;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="EKHVFJAHNb9ag2O2P0XY-1" source="EKHVFJAHNb9ag2O2P0XY-10">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="81" y="242.5" as="sourcePoint" />
+            <mxPoint x="214" y="48.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="346" y="49" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-4" value="+ fireWeapon():&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; Void&lt;div&gt;+ fireWeapon(int):&amp;nbsp; &amp;nbsp; &amp;nbsp; Void&lt;/div&gt;&lt;div&gt;+ activate(boolean):&amp;nbsp; &amp;nbsp;Void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="EKHVFJAHNb9ag2O2P0XY-1">
+          <mxGeometry y="26" width="214" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-6" value="Gun" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="63" y="435.5" width="283" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-9" value="+ Gun():&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; Void&lt;div&gt;+ fireWeapon()&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Void&lt;/div&gt;&lt;div&gt;+ fireWeapon(int):&amp;nbsp; &amp;nbsp; &amp;nbsp; Void&lt;/div&gt;&lt;div&gt;+ activate(boolean):&amp;nbsp; &amp;nbsp;Void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;lt;&amp;lt;Implements WeaponInterface&amp;gt;&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="EKHVFJAHNb9ag2O2P0XY-6">
+          <mxGeometry y="26" width="283" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-10" value="Bomb" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="514" y="438.5" width="304" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-11" value="+ Bomb():&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Void&lt;div&gt;+ fireWeapon()&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Void&lt;/div&gt;&lt;div&gt;+ fireWeapon(int):&amp;nbsp; &amp;nbsp; &amp;nbsp; Void&lt;/div&gt;&lt;div&gt;+ activate(boolean):&amp;nbsp; &amp;nbsp;Void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;lt;&amp;lt;Implements WeaponInterface&amp;gt;&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="EKHVFJAHNb9ag2O2P0XY-10">
+          <mxGeometry y="26" width="304" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-12" value="Game" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="262" y="656" width="351" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-13" value="+ Game():&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; Void&lt;div&gt;+ main(args: String[]):&amp;nbsp; &amp;nbsp;Void&lt;/div&gt;&lt;div&gt;+ fireWeapon(WeaponInterface):&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Void&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="EKHVFJAHNb9ag2O2P0XY-12">
+          <mxGeometry y="26" width="351" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-14" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.47;exitY=0.004;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.014;entryY=0.404;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="EKHVFJAHNb9ag2O2P0XY-6" target="EKHVFJAHNb9ag2O2P0XY-4">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="179.5" y="320" as="sourcePoint" />
+            <mxPoint x="339.5" y="320" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="196" y="242" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EKHVFJAHNb9ag2O2P0XY-17" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.505;entryY=1.035;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="EKHVFJAHNb9ag2O2P0XY-12" target="EKHVFJAHNb9ag2O2P0XY-4">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="414" y="357" as="sourcePoint" />
+            <mxPoint x="574" y="357" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

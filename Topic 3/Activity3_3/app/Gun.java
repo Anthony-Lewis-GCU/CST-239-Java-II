@@ -1,25 +1,24 @@
 package app;
 
 /**
- * The Gun class represents a specific type of Weapon.
- * It extends the abstract Weapon class and provides concrete implementations
- * for firing the gun and activating it.
+ * The Gun class represents a simple firearm that implements
+ * the WeaponInterface. It provides methods to activate the weapon
+ * and fire it with or without specifying a power level.
  */
-public class Gun extends Weapon {
+public class Gun implements WeaponInterface {
 
-	/**
-	 * Default constructor for Weapon.
-	 * No special initialization is required.
-	 */
-	public Gun() {
-	    // No initialization needed
-	}
-	
-	/**
-     * Overrides the fireWeapon(int) method from Weapon.
-     * Prints a message indicating the gun is fired with the specified power.
+    /**
+     * Default constructor for Gun.
+     * No special initialization is required.
+     */
+    public Gun() {
+        // No initialization needed
+    }
+    
+    /**
+     * Fires the gun with a specified power level.
      *
-     * @param power The power level of the gun's attack
+     * @param power The power/intensity at which the gun is fired
      */
     @Override
     public void fireWeapon(int power) {
@@ -27,23 +26,20 @@ public class Gun extends Weapon {
     }
     
     /**
-     * Overloaded version of fireWeapon() with no parameters.
-     * Demonstrates method overloading and calls the superclass method
-     * with a default power of 10.
+     * Fires the gun using a default power or mode.
      */
+    @Override
     public void fireWeapon() {
-        System.out.println("In overloaded Gun.fireWeapon()");
-        super.fireWeapon(10); // Calls Weapon.fireWeapon(int) with default power
+        System.out.println("In Gun.fireWeapon()");
     }
 
     /**
-     * Implements the abstract activate() method from Weapon.
-     * Prints a message indicating whether the gun is being activated or deactivated.
+     * Activates or deactivates the gun.
      *
      * @param enable True to activate the gun, false to deactivate
      */
     @Override
     public void activate(boolean enable) {
-        System.out.println("In the Gun.activate() with an enable of " + enable);     
+        System.out.println("In the Gun.activate() with an enable of " + enable);    
     }
 }
